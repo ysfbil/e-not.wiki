@@ -1,1 +1,3 @@
-•	Daha önce notları kaydete bastığınızda e-okul sistemi notları kaydedemeden bir hata oluştuysa merak etmeyin, program girdiğniz notları hafızasına almıştır. •	Not girişi sayfasına tekrar girip sınıfı, dersi, yazılı seçimlerini yapınız. •	Sayfa notların girişi için hazır olduğunda üst menüden Geri Al'a tıklayınız. (Notları otomatikmen tekrar girildiğini göreceksiniz. Emin olmak için birkaç notu kontrol etmenizi öneririz.) •	Güvenlik kodunu girip üst menüdeki Kaydet'e basınız.
+•	Daha önce notları kaydete bastığınızda e-okul sistemi notları kaydedemeden bir hata oluştuysa merak etmeyin, program girdiğniz notları hafızasına almıştır.
+•	Not girişi sayfasına tekrar girip sınıfı, dersi, yazılı seçimlerini yapınız. •	Sayfa notların girişi için hazır olduğunda üst menüden Geri Al'a tıklayınız. (Notları otomatikmen tekrar girildiğini göreceksiniz. Emin olmak için birkaç notu kontrol etmenizi öneririz.) 
+•	Güvenlik kodunu girip üst menüdeki Kaydet'e basınız.
