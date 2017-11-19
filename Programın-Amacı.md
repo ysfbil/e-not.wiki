@@ -1,0 +1,1 @@
+e-Not programı e-okula not girişi yaparken kaydete bastığınızda bağlantının kopması veya başka nedenlerle notları kaydedemediğinizde tekrar aynı notları girmenize gerek kalmadan tek bir düğmeye basarak önceki notları otomatik olarak e-okula giren bir yazılımdır.
